@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: Namespace
+
+metadata:
+  name: eks-lab
+  labels:
+    purpose: eks-end-to-end-lab
